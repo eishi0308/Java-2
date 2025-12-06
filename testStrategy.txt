@@ -1,0 +1,188 @@
+Test plan
+
+1 Create an  object with the default constructor.
+
+2 Create an  object with the non-default constructor:
+
+    with valid field values
+
+    with invalid field values
+        species
+        destination
+        injured
+        baby
+        Migaloo
+        calve
+        rare
+
+3 Test all get methods:
+
+    Test getSpecies()
+
+    Test getDestination()
+
+    Test getInjured()
+
+    Test getBaby()
+
+    Test getMigaloo()
+
+    Test getCalve()
+
+    Test getRare()
+
+4 Test all set methods:
+
+    Test setSpecies()
+
+        with valid field values
+
+        with invalid field values
+
+    Test setDestination()
+
+        with valid field values
+
+        with invalid field values
+
+    Test setInjured()
+
+        with valid field values
+
+        with invalid field values
+
+    Test setBaby()
+
+        with valid field values
+
+        with invalid field values
+    
+     Test setMigaloo()
+
+        with valid field values
+
+        with invalid field values
+
+     Test setCalve()
+
+        with valid field values
+
+        with invalid field values
+
+    Test setRare()
+
+        with valid field values
+
+        with invalid field values
+
+
+The actual tests
+
+Test 1 
+
+Create an Whale object with the default constructor.
+
+Test data:
+
+        species: "unknown"
+        destination: true
+        injured: true
+        baby: true
+        Migaloo: true
+        calve: true
+        rare: true
+
+Expected results:
+
+        species: "unknown"
+        destination: true
+        injured: true
+        baby: true
+        Migaloo: true
+        calve: true
+        rare: true
+
+
+Actual results:
+
+TBC
+
+
+Test 2.1
+
+Create an Employee object with the non-default constructor with valid field values.
+
+Test data:
+
+    species: 
+    destination:
+    injured:
+    baby:
+    Migaloo:
+    calve:
+    rare:
+
+Expected results:
+
+staffId:           "517"
+
+payScale:       'X'
+
+isEmployee:  false
+
+Actual results:
+
+TBC
+
+
+Test 2.1b.1
+
+Create an Employee object with the non-default constructor with invalid field values.
+
+Test data:
+
+staffId:           "99"
+
+payScale:       'a'
+
+isEmployee:  true
+
+Expected results:
+
+staffId:           "517"
+
+payScale:       'X'
+
+isEmployee:  false
+
+Actual results:
+
+TBC
+
+
+Test 2.1b.2
+
+Create an Employee object with the non-default constructor with invalid field values.
+
+Test data:
+
+staffId:           "abc"
+
+payScale:       '6'
+
+isEmployee:  true
+
+Expected results:
+
+staffId:           "000"
+
+payScale:       'X'
+
+isEmployee:  false
+
+Actual results:
+
+TBC
+
+
+

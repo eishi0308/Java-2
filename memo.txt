@@ -1,0 +1,95 @@
+// displays the following information
+public void display
+{
+    System.out.println("Total number of whales sighted is: " + total number of whales)
+    System.out.println("Species of whales sighted is: " + species of whale)
+    System.out.println("direction of travel(north or south) is: " + north or south)
+    System.out.println("whether it is injured: " + injured or not injured)
+
+    if Migaloo == true
+    {
+         System.out.println("the direction of his travel is: " + direction of his travel)
+         System.out.println("Is Migaloo injured?: " + injured or not injured)
+    }
+}
+
+public void update season observations(.   ) 
+{
+    if() 
+    {
+        
+    }
+
+    else if ()
+    {
+        
+    }
+}
+
+public void calculate WWLD(.   ) 
+{
+    WWLD = total_adults + 2 x total_calves + 4 x total_rare_whales + 10 x Migaloo
+}
+
+
+
+// 1.	Total number of whales sighted (including calves)
+// 2.	For each adult whale sighted:
+// 0.	species of whale
+// 1.	direction of travel (north or south)
+// 2.	if it has an accompanying calf 
+// 3.	whether it is injured
+// 3.	a message is displayed if Migaloo was sighted, giving the direction of his travel and if he appears injured.
+// The season observations data is updated
+// (WWLD) for the location is calculated from the season observation data
+// WWLD = total_adults + 2 x total_calves + 4 x total_rare_whales + 10 x Migaloo
+// Blue whales and Orcas are considered to be rare whales.
+
+
+
+public void display
+{
+    System.out.println("Hamback whales's total number observed over the four locations is: " + total number of whales)
+    System.out.println("Hamback whales's total number of calves is: " + the number of Hamback whales in Eden, Jervis Bay, Byron Bay, Hervey Bay)
+    System.out.println("Hamback whales's total number of injured whales: " + the number of Hamback whales injured  in Eden, Jervis Bay, Byron Bay, Hervey Bay)
+    System.out.println("Was Migaloo sighted? (Yes or No): " + sighted or not sighted)
+    System.out.println("The most desirable location to view whales is:" + the highest WWLD location)
+}
+
+
+
+
+
+// displayed on the screen. 
+
+// 1.	For each type of whale:
+// o	total number observed over the four locations
+// o	total number of calves 
+// o	total number of injured whales 
+// o	whether Migaloo was sighted
+
+// 2.	The most desirable location to view whales, 
+// i.e. the location with the highest WWLD.
+
+
+
+Random random = new Random();
+int num = random.nextInt(20);
+if (num == 0) {}
+
+
+//1	At each location there is a random number of 0-9 adult whales, with each number having an equal probability. 
+// 2Humpback, Minke, Southern Right, Blue, Orca.
+//3 calculate the probability of sighting a particular species of whale, generate a random number from 1 to 100
+// 41% chance 
+// 5nominate numbers 1-50 for a Humpback, 51-75 for a Minke, etc.
+// 1% chance that a humpback adult whale will be Migaloo, 
+// 	Migaloo can only be sighted at most once each day overall locations.
+// travel of a whale is north or south, with an equal probability of 
+// 	If a whale is travelling south then it may have an accompanying 0-1 calves, with each number having an equal probability.
+// 	10% chance of being injured. 
+
+
+
+
+
